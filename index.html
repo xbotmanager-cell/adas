@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070812">
+  <meta name="description" content="Hizzo Hub — a cinematic world of movies, stories and entertainment.">
+  <title>HIZZO HUB — Enter the Scene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Hizzo Hub home"><span class="brand-mark">H</span><span>HIZZO<span class="brand-muted">HUB</span></span></a>
+    <nav class="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#world">The World</a>
+      <a href="#movies">Movies</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="#movies">Explore <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR ENTERTAINMENT UNIVERSE</p>
+        <h1>WELCOME TO<br><span class="outline-word">HIZZO</span> <span class="gradient-word">HUB.</span></h1>
+        <p class="hero-sub">Where stories take the spotlight.<br>Step inside a world built for movie lovers.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#movies">Explore the hub <span>↗</span></a>
+          <a class="button button-ghost" href="#world"><span class="play-icon">▶</span> Discover the world</a>
+        </div>
+        <div class="hero-meta"><span>01 / 04</span><i></i><span>SCROLL TO EXPLORE</span></div>
+      </div>
+      <div class="scene-wrap">
+        <canvas id="scene" aria-label="Animated 3D Hizzo Hub scene"></canvas>
+        <div class="scene-glow"></div>
+        <div class="scene-label"><span>3D EXPERIENCE</span><b>THE HUB IS ALIVE</b></div>
+        <div class="scene-hint">DRAG TO ROTATE <span>✳</span></div>
+      </div>
+      <div class="hero-bottom"><span>HIZZO HUB © 2026</span><span>BUILT FOR THE LOVE OF CINEMA</span><span>SCROLL ↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Hizzo Hub tagline">
+      <div class="ticker-track"><span>LIGHTS</span><b>✳</b><span>CAMERA</span><b>✳</b><span>YOUR WORLD</span><b>✳</b><span>HIZZO HUB</span><b>✳</b><span>LIGHTS</span><b>✳</b><span>CAMERA</span><b>✳</b><span>YOUR WORLD</span><b>✳</b><span>HIZZO HUB</span><b>✳</b></div>
+    </section>
+
+    <section class="world section" id="world">
+      <div class="section-head">
+        <div><p class="eyebrow">01 — THE EXPERIENCE</p><h2>MORE THAN A<br><span class="gradient-word">HOMEPAGE.</span></h2></div>
+        <p class="section-intro">A little universe with its own energy. Explore a cinematic space where every detail has a purpose and every visit feels like an entrance.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large">
+          <div class="feature-number">01</div><div class="orb orb-purple"></div>
+          <div class="feature-content"><span class="feature-tag">IMMERSIVE DESIGN</span><h3>Enter<br>another dimension.</h3><p>Depth, motion and light come together to create a world that feels alive.</p></div>
+          <span class="feature-arrow">↗</span>
+        </article>
+        <article class="feature-card feature-small">
+          <div class="feature-number">02</div><div class="rings"></div>
+          <div class="feature-content"><span class="feature-tag">MOVIE CULTURE</span><h3>Stories<br>that stay.</h3><p>A home for the films and moments worth talking about.</p></div>
+          <span class="feature-arrow">↗</span>
+        </article>
+        <article class="feature-card feature-wide">
+          <div class="feature-number">03</div><div class="stars">✦　✧　✦</div>
+          <div class="feature-content"><span class="feature-tag">MADE TO EXPLORE</span><h3>Your next favourite<br>story starts here.</h3><p>Discover, enjoy and keep coming back for more.</p></div>
+          <span class="feature-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="movies section" id="movies">
+      <div class="section-head">
+        <div><p class="eyebrow">02 — THE SPOTLIGHT</p><h2>THE MOVIE<br><span class="gradient-word">UNIVERSE.</span></h2></div>
+        <p class="section-intro">A showcase ready for Hizzo Hub's favourite movies, trailers and recommendations. Replace these sample cards with real titles and links.</p>
+      </div>
+      <div class="movie-grid">
+        <article class="movie-card movie-one"><div class="movie-art"><span class="art-word">NOVA</span><span class="art-orbit"></span><span class="art-caption">BEYOND THE UNKNOWN</span></div><div class="movie-info"><div><span class="movie-type">SCI-FI · SAMPLE</span><h3>Nova Horizon</h3></div><span class="movie-index">01</span></div></article>
+        <article class="movie-card movie-two"><div class="movie-art"><span class="art-word">AFTER<br>DARK</span><span class="art-moon"></span><span class="art-caption">THE NIGHT REMEMBERS</span></div><div class="movie-info"><div><span class="movie-type">THRILLER · SAMPLE</span><h3>After Dark</h3></div><span class="movie-index">02</span></div></article>
+        <article class="movie-card movie-three"><div class="movie-art"><span class="art-word">WILD<br>RUN</span><span class="art-sun"></span><span class="art-caption">NO ROAD. NO RULES.</span></div><div class="movie-info"><div><span class="movie-type">ACTION · SAMPLE</span><h3>Wild Run</h3></div><span class="movie-index">03</span></div></article>
+      </div>
+      <p class="sample-note">MOVIE TITLES AND ARTWORK ABOVE ARE PLACEHOLDERS — CUSTOMISE THEM BEFORE PUBLISHING.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-panel">
+        <div class="about-visual"><div class="big-h">H</div><div class="about-orbit orbit-a"></div><div class="about-orbit orbit-b"></div><span class="about-stamp">HIZZO<br>HUB<br>®</span></div>
+        <div class="about-copy"><p class="eyebrow">03 — THE NAME</p><h2>THIS IS<br><span class="gradient-word">HIZZO HUB.</span></h2><p>A digital home for entertainment, movie discoveries and cinematic energy. The experience is just getting started.</p><a class="text-link" href="#home">BACK TO THE TOP <span>↑</span></a></div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <p class="eyebrow">THE SCENE IS YOURS</p><h2>READY TO<br><span class="gradient-word">EXPLORE?</span></h2>
+      <a class="button button-primary" href="#home">Return to the beginning <span>↑</span></a>
+      <div class="cta-glow"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">H</span><span>HIZZO<span class="brand-muted">HUB</span></span></a><span>© 2026 HIZZO HUB. ALL RIGHTS RESERVED.</span><span>MADE TO MOVE YOU.</span></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
